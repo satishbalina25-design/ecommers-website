@@ -1,0 +1,32 @@
+body{
+    margin:0;
+    font-family:Arial;
+}
+
+header{
+    background:#222;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    text-align:center;
+    margin-top:100px;
+}
+
+button{
+    background:blue;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+}
